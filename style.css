@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Jost", sans-serif;
+  line-height: 1.6;
+  background: #f4f4f4;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+nav {
+  background: #222;
+  padding: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding-bottom: 0.2rem;
+}
+
+nav a.active {
+  border-bottom: 2px solid #4dabf7;
+}
+
+section {
+  padding: 3rem 2rem;
+}
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.card-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.hero {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #e9ecef;
+}
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+.card:hover {
+  cursor: pointer;
+  transform: translateY(-4px);
+}
+
+.card,
+.btn,
+button,
+nav a {
+  transition: 0.2s ease;
+}
+
+.card.active {
+  outline: 2px solid #007bff;
+  background: #e7f1ff;
+}
+
+.card:focus-visible,
+.btn:focus-visible,
+button:focus-visible,
+nav a:focus-visible {
+  outline: 2px solid #007bff;
+  outline-offset: 3px;
+}
+
+.service-preview {
+  margin-top: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.form-status {
+  min-height: 1.5rem;
+  font-weight: 600;
+  color: #0a7a33;
+}

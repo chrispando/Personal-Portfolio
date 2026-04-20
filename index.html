@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christopher Pando</title>
+    <meta name="description" content="My portfolio" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Christopher Pando</h1>
+        <p>Welcome to my GitHub Pages site.</p>
+        <p>I build .NET and web projects.</p>
+
+        <a href="#contact" class="btn">Get Started</a>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>Innovative and motivated associate software engineer with a strong foundation in full-stack development,
+            specializing in the .NET Framework. Skilled in C#, Java, .NET Framework, REST APIs, MS SQL Server, and
+            Azure, with hands-on experience building user interfaces and server-side components. Experienced in Agile
+            environments and cross-functional collaboration, developing functional diagrams and integrating complex
+            systems. Strong problem-solving and communication skills with a commitment to high-quality code delivery.
+        </p>
+    </section>
+
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="card-container">
+            <article class="card" tabindex="0">
+                <h3>Web Design</h3>
+                <p>Modern layouts for small businesses and portfolios.</p>
+            </article>
+            <article class="card" tabindex="0">
+                <h3>SEO Basics</h3>
+                <p>Clean structure and metadata to help search visibility.</p>
+            </article>
+            <article class="card" tabindex="0">
+                <h3>Maintenance</h3>
+                <p>Simple updates and content changes when needed.</p>
+            </article>
+        </div>
+        <p class="service-preview" aria-live="polite">Select a service card to highlight what you want to explore.</p>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form action="#">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button id="form-submit" type="submit">Send</button>
+            <p class="form-status" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chris Pando. All rights reserved.</p>
+        <p>
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms</a>
+        </p>
+    </footer>
+
+
+
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
